@@ -7,4 +7,4 @@ export default defineConfig(({ command }) => ({
   plugins: [react(), svgr()],
 }));
 
-// changes made ?//
+// changes made //
