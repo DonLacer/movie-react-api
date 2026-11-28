@@ -6,3 +6,5 @@ export default defineConfig(({ command }) => ({
   base: command === "build" ? "/movie-react-api/" : "/",
   plugins: [react(), svgr()],
 }));
+
+// changes made ?//
